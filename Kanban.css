@@ -1,0 +1,81 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(243, 175, 240);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Poppins", sans-serif;
+}
+.kanbanBoardContainer{
+    width: 100%;
+    padding: 1.2rem;
+    text-align: center;
+}
+.kanbanBoardContainer h1{
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 0.1rem;
+}
+hr{
+    margin-bottom: 2rem;
+    width: 25%;
+    margin-left: 38%;
+    line-height: 2px;
+    border: 2px solid rgb(236, 83, 208);
+    border-radius: 2px;
+}
+.boardContainer{
+    width: 100%;
+    max-width: 1500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.list{
+    padding: 1rem;
+    background-color:#eeeeeb79;
+    width: 20%;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    min-height: 400px;
+    box-shadow: 0 5px 8px black;
+}
+.list h2{
+    color: rgba(0, 0, 0, 0.586);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+.card{
+    background-color: white;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 5px;
+    cursor: grab;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.501);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:active{
+    cursor: grabbing;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px black;
+}
+.list.over{
+    background-color: #d1d3d8;
+    border: 2px solid #d641d6;
+}
+@media(max-width: 768px){
+    .boardContainer{
+        flex-direction: column;
+        align-items: center;
+    }
+    .list{
+        width: 80%;
+    }
+}
